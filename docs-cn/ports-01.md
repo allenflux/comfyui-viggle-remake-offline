@@ -1,4 +1,4 @@
-# ComfyUI-Viggle-Remake · 接线图册
+# Viggle Remake · 接线图册
 
 [返回节点索引](../README.md#catalog)
 
@@ -15,17 +15,7 @@
 
 工作流标识 `RemakeConditioning`　·　菜单 `Viggle Remake`
 
-```mermaid
-flowchart LR
-    N["Viggle Remake Conditioning"]
-    A["clip · CLIP<br/>vae · VAE<br/>audio_vae · VAE<br/>source · IMAGE<br/>另有 5 项"] -->|必填| N
-    B["audio · AUDIO<br/>ref_2 · IMAGE<br/>ref_3 · IMAGE<br/>ref_4 · IMAGE"] -->|可选| N
-    N -->|输出| Z["positive · CONDITIONING<br/>latent · LATENT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Viggle Remake Conditioning · 接线图](art/node-001.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -51,15 +41,7 @@ flowchart LR
 
 工作流标识 `RemakeKeyframeUntil`　·　菜单 `Viggle Remake`
 
-```mermaid
-flowchart LR
-    N["Viggle Remake Keyframe Until"]
-    A["model · MODEL<br/>keyframe_until · FLOAT"] -->|必填| N
-    N -->|输出| Z["MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Viggle Remake Keyframe Until · 接线图](art/node-002.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -73,15 +55,7 @@ flowchart LR
 
 工作流标识 `RemakeNoise`　·　菜单 `Viggle Remake`
 
-```mermaid
-flowchart LR
-    N["Viggle Remake Noise"]
-    A["positive · CONDITIONING<br/>seed · INT"] -->|必填| N
-    N -->|输出| Z["NOISE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Viggle Remake Noise · 接线图](art/node-003.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -95,15 +69,7 @@ flowchart LR
 
 工作流标识 `RemakePrefix`　·　菜单 `Viggle Remake`
 
-```mermaid
-flowchart LR
-    N["Viggle Remake Prefix"]
-    A["vae · VAE<br/>latent · LATENT<br/>prefix · IMAGE<br/>prefix_frames · INT<br/>另有 1 项"] -->|必填| N
-    N -->|输出| Z["LATENT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Viggle Remake Prefix · 接线图](art/node-004.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
